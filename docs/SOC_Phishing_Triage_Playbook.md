@@ -168,8 +168,8 @@ source="phishing_mail.log" src_ip=103.14.120.67
 |----------|------------|
 | Link in email | T1566.002, T1078 |
 | Malicious attachment | T1566.001, T1204.002 |
-| QR / quishing | T1566.002, T1204.002, T1078 |
-| BEC / wire fraud | T1534, T1657 |
+| QR / quishing | T1566.002, T1204.001, T1078 |
+| BEC / wire fraud | T1566, T1656, T1657 |
 
 ---
 

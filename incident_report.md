@@ -12,7 +12,7 @@
 | **Date Resolved**   | 2026-05-21                                     |
 | **Analyst**         | Azaldo Mazibuko — SOC Analyst                  |
 | **Classification**  | Phishing / Credential Harvesting               |
-| **MITRE Technique** | T1566.001 — Spearphishing Link                 |
+| **MITRE Technique** | T1566.002 — Spearphishing Link                 |
 | **NIST IR Phase**   | Post-Incident Activity (Phase 5 Complete)      |
 
 ---
@@ -114,8 +114,8 @@ Status       : 404 Not Found (infrastructure taken offline or URL rotated)
 
 | Phase             | Technique ID  | Technique Name                           |
 |-------------------|---------------|------------------------------------------|
-| Initial Access    | **T1566.001** | Phishing: Spearphishing Link             |
-| Credential Access | **T1078**     | Valid Accounts (intended outcome)        |
+| Initial Access    | **T1566.002** | Phishing: Spearphishing Link             |
+| Initial Access    | **T1078**     | Valid Accounts (intended outcome)        |
 | Defense Evasion   | **T1036**     | Masquerading (lookalike domain)          |
 | Defense Evasion   | **T1027**     | Obfuscated Files or Info (bare IP URL)   |
 | Collection        | **T1056**     | Input Capture (credential harvest page)  |
@@ -162,7 +162,7 @@ source="phishing_mail.log" "category=phishing"
 | 3    | VirusTotal v3 | Automatically queries IP address report       |
 | 4    | Result        | Threat intelligence returned in seconds       |
 
-**Webhook URL:** `https://shuffler.io/api/v1/hooks/webhook_1fe4f40c-49e8-47ee-8906-86b31f3cf8ac`
+**Webhook URL:** `https://shuffler.io/api/v1/hooks/webhook_<redacted>` (regenerated after publication)
 
 **Test Payload sent from Splunk:**
 ```json
@@ -188,7 +188,7 @@ source="phishing_mail.log" "category=phishing"
 - [x] Splunk detection rules created and validated (46 events indexed)
 - [x] SOAR automation pipeline built and tested end-to-end
 - [x] Phishing Incident Command Center dashboard created in Splunk
-- [x] Confirmed no user clicked the link (infrastructure returned 404)
+- [ ] Click activity not verified: the lab has no proxy or DNS logs (a 404 on the phishing host today does not prove no one clicked)
 
 ### 📋 Recommended Actions
 - [ ] **Block** IP `103.14.120.67` and `185.199.108.153` at perimeter firewall

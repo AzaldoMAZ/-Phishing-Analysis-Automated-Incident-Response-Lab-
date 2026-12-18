@@ -265,7 +265,7 @@ index=main host="mailserver01" "category=phishing"
 
 | Phase             | ID            | Name                                     | Mitigation                  |
 |-------------------|---------------|------------------------------------------|-----------------------------|
-| Initial Access    | T1566.001     | Phishing: Spearphishing Link             | Email filtering, MFA        |
+| Initial Access    | T1566.002     | Phishing: Spearphishing Link             | Email filtering, MFA        |
 | Credential Access | T1078         | Valid Accounts                           | MFA, PAM, Zero Trust        |
 | Defense Evasion   | T1036         | Masquerading                             | Domain monitoring, DMARC    |
 | Defense Evasion   | T1027         | Obfuscated Files or Info                 | URL inspection, sandboxing  |

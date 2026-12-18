@@ -254,10 +254,10 @@ Phishing-IR-Lab/
 |----|-----------|--------------|
 | T1566.001 | Spearphishing Attachment | Documented scenario / playbook |
 | T1566.002 | Spearphishing Link | URL in mail logs, Splunk SPL |
-| T1204.002 | User Execution: Malicious File | Quishing QR scan path |
+| T1204.001 | User Execution: Malicious Link | Quishing QR scan path |
 | T1078 | Valid Accounts | Credential harvest goal (OWA lure) |
-| T1534 | Internal Spearphishing | BEC scenario in playbook |
-| T1657 | Financial theft | BEC / wire fraud scenario |
+| T1656 | Impersonation | BEC scenario (external CEO lookalike domain) |
+| T1657 | Financial Theft | BEC / wire fraud scenario (documented, not simulated) |
 
 ---
 

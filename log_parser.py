@@ -204,7 +204,7 @@ def parse_log():
             "host": "mailserver01",
             "splunk_alert": "PHI-2026-001: Phishing Email Detected",
             "mitre": (
-                ["T1566.002", "T1204.002", "T1078"]
+                ["T1566.002", "T1204.001", "T1078"]
                 if is_quishing
                 else ["T1566.002", "T1078"] + (["T1656"] if has_impersonation else [])
             ),

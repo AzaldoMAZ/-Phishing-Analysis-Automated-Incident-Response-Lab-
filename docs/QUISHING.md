@@ -16,7 +16,7 @@
 ## MITRE ATT&CK
 
 - **T1566.002** — Spearphishing Link (payload delivered via QR, not body hyperlink)
-- **T1204.002** — User Execution: Malicious File (user scans image attachment)
+- **T1204.001** — User Execution: Malicious Link (user scans the QR code and opens the URL)
 - **T1078** — Valid Accounts (credential harvest goal)
 
 ## Detection approach

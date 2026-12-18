@@ -44,7 +44,7 @@
     "recipient": "finance@company.com",
     "sender": "ceo@company-com.xyz",
     "src_ip": "203.0.113.10",
-    "mitre": ["T1534", "T1657"],
+    "mitre": ["T1566", "T1656", "T1657"],
     "auth": {"spf": "fail", "dkim": "none", "dmarc": "fail"},
     "iocs": [
       {"type": "domain", "value": "company-com.xyz", "severity": "HIGH"},
